@@ -171,6 +171,12 @@
     g_form.setDisplay('csc_global_validation_type', false);
     g_form.setMandatory('csc_global_domain_mail', false);
     g_form.setDisplay('csc_global_domain_mail', false);
+	g_form.setMandatory('phoneNumber', false);
+    g_form.setDisplay('phoneNumber', false);
+    g_form.setMandatory('businessUnit', false);
+    g_form.setDisplay('businessUnit', false);
+    g_form.setMandatory('organizationContact', false);
+    g_form.setDisplay('organizationContact', false);
 
 
     for (var i = 1; i <= 30; i++) {
@@ -189,7 +195,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fce144f51b65d550cda7db91dd4bcbb1</sys_id>
-        <sys_mod_count>120</sys_mod_count>
+        <sys_mod_count>121</sys_mod_count>
         <sys_name>Enroll cert - Hiding the fields to make the form dynamic</sys_name>
         <sys_overrides/>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
@@ -198,7 +204,7 @@
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>catalog_ui_policy_fce144f51b65d550cda7db91dd4bcbb1</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-05 06:17:25</sys_updated_on>
+        <sys_updated_on>2026-11-18 03:37:59</sys_updated_on>
         <table/>
         <ui_type>10</ui_type>
         <va_supported>true</va_supported>

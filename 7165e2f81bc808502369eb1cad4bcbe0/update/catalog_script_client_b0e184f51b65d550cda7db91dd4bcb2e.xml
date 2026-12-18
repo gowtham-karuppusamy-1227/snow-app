@@ -32,13 +32,16 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         var bit_length = g_form.getValue('bit_length');
         var ca_policy = g_form.getValue('ca_policy_details');
         var amazon_issuer = g_form.getValue('issuer');
-		var avx_issuer_location = g_form.getValue('avx_issuer_location');
-		var ca_account = g_form.getValue('validate_ca_account');
+        var avx_issuer_location = g_form.getValue('avx_issuer_location');
+        var ca_account = g_form.getValue('validate_ca_account');
         g_form.setDisplay('ecdsa_curve', true);
         g_form.setMandatory('ecdsa_curve', true);
         g_form.clearOptions('ecdsa_curve');
         g_form.addOption('ecdsa_curve', '', 'Select');
         g_form.setValue('ecdsa_curve', '', 'Select');
+        if (CA == 'Comodo Certificate Manager') {
+            CA = 'Sectigo';
+        }
         try {
             ca_policy = JSON.parse(ca_policy);
         } catch (err) {
@@ -168,7 +171,7 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>b0e184f51b65d550cda7db91dd4bcb2e</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>17</sys_mod_count>
         <sys_name>set_ecdsa_curve</sys_name>
         <sys_overrides/>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
@@ -177,7 +180,7 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>catalog_script_client_b0e184f51b65d550cda7db91dd4bcb2e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-04-27 11:18:00</sys_updated_on>
+        <sys_updated_on>2026-12-15 13:58:27</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>

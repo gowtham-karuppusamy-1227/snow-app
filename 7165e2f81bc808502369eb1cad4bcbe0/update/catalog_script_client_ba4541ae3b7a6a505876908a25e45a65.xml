@@ -22,8 +22,7 @@
     if (isLoading || newValue == '') {
         return;
     }
-    var enable_enpoint_csr = g_form.getValue('enable_enpoint_csr');
-	alert(enable_enpoint_csr);
+    var enable_enpoint_csr = g_form.getValue('enable_endpoint_csr');
     if (enable_enpoint_csr == "true") {
         g_form.clearValue('key_vault_name');
         g_form.clearOptions('key_vault_name');
@@ -63,7 +62,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>ba4541ae3b7a6a505876908a25e45a65</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_name>set_endpoint_option</sys_name>
         <sys_overrides/>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
@@ -72,7 +71,7 @@
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>catalog_script_client_ba4541ae3b7a6a505876908a25e45a65</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-05 09:51:57</sys_updated_on>
+        <sys_updated_on>2026-11-12 10:18:14</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>

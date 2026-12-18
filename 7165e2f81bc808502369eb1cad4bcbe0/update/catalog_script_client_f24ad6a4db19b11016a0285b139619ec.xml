@@ -61,7 +61,6 @@
             g_form.addOption('certificate', field_value, field_value);
             g_form.setValue('certificate',field_value);
             var cert = g_form.getValue('certificate');
-            alert(cert);
         } catch (error) {
             g_form.addErrorMessage("Error: " + error);
             var message = 'Error occured while fetching certificate details from the certificate table - ' + error;
@@ -108,7 +107,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f24ad6a4db19b11016a0285b139619ec</sys_id>
-        <sys_mod_count>22</sys_mod_count>
+        <sys_mod_count>23</sys_mod_count>
         <sys_name>renew_set_common_name</sys_name>
         <sys_overrides/>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
@@ -117,7 +116,7 @@
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>catalog_script_client_f24ad6a4db19b11016a0285b139619ec</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-08-26 10:02:47</sys_updated_on>
+        <sys_updated_on>2026-12-18 06:55:22</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>

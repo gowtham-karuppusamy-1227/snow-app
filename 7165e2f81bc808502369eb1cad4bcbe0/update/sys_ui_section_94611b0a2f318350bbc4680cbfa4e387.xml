@@ -4,13 +4,13 @@
             <element>enable_automatic_renewal_regeneration</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-07-05 07:00:07</sys_created_on>
-            <sys_id>4e0d8e032f3d4b50bbc4680cbfa4e3ff</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>1972e0a02fbc1710bbc4680cbfa4e3b2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Automation" display_value="Certificate Automation" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">94611b0a2f318350bbc4680cbfa4e387</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-07-05 07:00:07</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>automatic_certificate_action</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-07-05 07:00:07</sys_created_on>
-            <sys_id>0a0dce032f3d4b50bbc4680cbfa4e300</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>d172e0a02fbc1710bbc4680cbfa4e3b3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Automation" display_value="Certificate Automation" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">94611b0a2f318350bbc4680cbfa4e387</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-07-05 07:00:07</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>days_before_expiry</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-07-05 07:00:07</sys_created_on>
-            <sys_id>8a0dce032f3d4b50bbc4680cbfa4e30d</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>9d72e0a02fbc1710bbc4680cbfa4e3b3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Automation" display_value="Certificate Automation" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">94611b0a2f318350bbc4680cbfa4e387</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-07-05 07:00:07</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,15 +46,29 @@
             <element>.split</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-07-05 07:00:07</sys_created_on>
-            <sys_id>460dce032f3d4b50bbc4680cbfa4e30e</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>5972e0a02fbc1710bbc4680cbfa4e3b4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Automation" display_value="Certificate Automation" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">94611b0a2f318350bbc4680cbfa4e387</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-07-05 07:00:07</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>renew_catalog_automation</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>1572e0a02fbc1710bbc4680cbfa4e3b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Certificate Automation" display_value="Certificate Automation" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">94611b0a2f318350bbc4680cbfa4e387</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption>Certificate Automation</caption>

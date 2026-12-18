@@ -54,11 +54,11 @@ function fetchAppviewxData() {
                     log.message = "Schedule job for the company - " + company_display_name + " is started.";
                     log.company = company_name;
                     log.insert();
-                    new x_avx_appviewx_aut.scheduler_for_policy_sync().schedulerForPolicySync(company_name);
-                    new x_avx_appviewx_aut.update_inventory_certificates().updateCertificateTable(company_name);
+                    // new x_avx_appviewx_aut.scheduler_for_policy_sync().schedulerForPolicySync(company_name);
+                    // new x_avx_appviewx_aut.update_inventory_certificates().updateCertificateTable(company_name);
                     new x_avx_appviewx_aut.update_device_inventory().updateDeviceInventory(company_name);
-                    new x_avx_appviewx_aut.scheduler_for_ca_settings_sync().schedulerForCaSettingsSync(company_name);
-                    new x_avx_appviewx_aut.update_certificate_attributes().updateCertificateAttributes(company_name);
+                    // new x_avx_appviewx_aut.scheduler_for_ca_settings_sync().schedulerForCaSettingsSync(company_name);
+                    // new x_avx_appviewx_aut.update_certificate_attributes().updateCertificateAttributes(company_name);
                     log.initialize();
                     log.level = 'Info';
                     log.script = 'Scheduler';
@@ -108,7 +108,7 @@ function fetchAppviewxData() {
         <sys_created_on>2023-01-19 05:32:54</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>21f86964db282d1016a0285b13961977</sys_id>
-        <sys_mod_count>93</sys_mod_count>
+        <sys_mod_count>94</sys_mod_count>
         <sys_name>AppViewX Inventory Scheduler</sys_name>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
         <sys_policy/>
@@ -116,7 +116,7 @@ function fetchAppviewxData() {
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>sysauto_script_21f86964db282d1016a0285b13961977</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-05 17:40:12</sys_updated_on>
+        <sys_updated_on>2026-12-09 09:10:47</sys_updated_on>
         <time_zone>GMT</time_zone>
         <upgrade_safe>false</upgrade_safe>
     </sysauto_script>

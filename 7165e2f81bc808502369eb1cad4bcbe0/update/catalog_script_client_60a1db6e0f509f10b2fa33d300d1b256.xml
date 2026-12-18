@@ -163,8 +163,6 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
                                             //     throw 'Server type is not configured in AppviewX Policy.';
                                             // }
                                             // var servers = server.serverType || [];
-											alert("HI");
-											alert(JSON.stringify(servers));
 											servers = JSON.stringify(servers);
                                             setServerType(servers);
                                         }
@@ -210,7 +208,7 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>60a1db6e0f509f10b2fa33d300d1b256</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>17</sys_mod_count>
         <sys_name>set_csc_global_server_type</sys_name>
         <sys_overrides/>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
@@ -219,7 +217,7 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>catalog_script_client_60a1db6e0f509f10b2fa33d300d1b256</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-05 06:44:28</sys_updated_on>
+        <sys_updated_on>2026-11-23 12:41:15</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>

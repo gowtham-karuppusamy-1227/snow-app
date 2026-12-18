@@ -180,6 +180,7 @@ update_device_inventory.prototype = {
                         dev_obj.device_category = total_records[iterator].category;
                         dev_obj.device_status = total_records[iterator].status;
                         dev_obj.device_type = "";
+						dev_obj.platform = total_records[iterator].platform;
 						dev_obj.company = company_name;
                         dev_obj.update();
                         delete device_list[device_list.indexOf(query_name)];
@@ -190,6 +191,7 @@ update_device_inventory.prototype = {
                     dev_obj.vendor_name = total_records[iterator].vendor;
                     dev_obj.device_category = total_records[iterator].category;
                     dev_obj.device_status = total_records[iterator].status;
+					dev_obj.platform = total_records[iterator].platform;
                     dev_obj.device_type = "";
 					dev_obj.company = company_name;
                     dev_obj.insert();
@@ -249,7 +251,7 @@ update_device_inventory.prototype = {
         <sys_created_on>2023-01-20 10:04:25</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>21082f7cdb2c6d1016a0285b13961980</sys_id>
-        <sys_mod_count>31</sys_mod_count>
+        <sys_mod_count>32</sys_mod_count>
         <sys_name>update_device_inventory</sys_name>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
         <sys_policy>read</sys_policy>
@@ -257,6 +259,6 @@ update_device_inventory.prototype = {
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>sys_script_include_21082f7cdb2c6d1016a0285b13961980</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-03-31 07:50:48</sys_updated_on>
+        <sys_updated_on>2026-11-17 09:32:49</sys_updated_on>
     </sys_script_include>
 </record_update>

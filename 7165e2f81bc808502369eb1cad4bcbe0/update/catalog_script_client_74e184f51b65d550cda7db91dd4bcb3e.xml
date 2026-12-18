@@ -294,9 +294,6 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         g_form.clearOptions('bit_length');
         g_form.clearOptions('key_version');
         var CA = g_form.getValue('certificate_authority');
-        // if (CA === 'Comodo Certificate Manager') {
-        //    CA = 'Sectigo';
-        // }
         var itr_res = g_form.getValue('ca_policy_details');
         var csr_input = g_form.getValue('csr_input_method');
         var amazon_issuer = g_form.getValue('issuer');
@@ -423,9 +420,13 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
                         g_form.clearValue('avx_pki_native_issuer_location');
                         g_form.setDisplay('avx_pki_native_issuer_location', true);
                         g_form.setMandatory('avx_pki_native_issuer_location', true);
+                        g_form.clearOptions('issuer_name');
+                        g_form.clearValue('issuer_name');
                         g_form.setDisplay('issuer_name', true);
                         g_form.setMandatory('issuer_name', true);
                         g_form.addOption('issuer_name', '', 'Select');
+                        g_form.clearOptions('avx_template');
+                        g_form.clearValue('avx_template');
                         g_form.setDisplay('avx_template', true);
                         g_form.setMandatory('avx_template', true);
                         g_form.addOption('avx_template', '', 'Select');
@@ -699,11 +700,6 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
                     g_form.setDisplay('avx_issuer_location', true);
                     g_form.setMandatory('avx_issuer_location', true);
                     g_form.addOption('avx_issuer_location', '', 'Select');
-                    // 					g_form.clearOptions('avx_issuer_name');
-                    // 					g_form.clearValue('avx_issuer_name');
-                    // 					g_form.setDisplay('avx_issuer_name', true);
-                    // 					g_form.setMandatory('avx_issuer_name', true);
-                    // 					g_form.addOption('avx_issuer_name', '', 'Select');
                     var pki_casettings = result.caSettings;
                     for (var pki = 0; pki < pki_casettings.length; pki++) {
                         if (pki_casettings[pki].name === ca_account) {
@@ -713,13 +709,6 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
                             throw "Issuer Location is not found for the AppViewX PKIaaS. Check with AppViewX CA Policy";
                         }
                         g_form.addOption('avx_issuer_location', pki_casettings[pki].issuerLocation, pki_casettings[pki].issuerLocation);
-                        //                         if (!pki_casettings[pki].issuerName) {
-                        //                             throw "Issuer Name is not found for the AppViewX PKIaaS. Check with AppViewX CA Policy";
-                        //                         }
-                        //                         var avx_issuer_names = pki_casettings[pki].issuerName;
-                        //                         for (var name = 0; name < avx_issuer_names.length; name++) {
-                        //                             g_form.addOption('avx_issuer_name', avx_issuer_names[name], avx_issuer_names[name]);
-                        //                         }
                     }
                     if (ca_flag === 0) {
                         throw "Selected ca " + ca_account + " is not configured in the AppViewX.";
@@ -780,12 +769,16 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
                     g_form.clearValue('avx_pki_native_issuer_location');
                     g_form.setDisplay('avx_pki_native_issuer_location', true);
                     g_form.setMandatory('avx_pki_native_issuer_location', true);
+                    g_form.clearOptions('issuer_name');
+                    g_form.clearValue('issuer_name');
                     g_form.setDisplay('issuer_name', true);
                     g_form.setMandatory('issuer_name', true);
-                    // g_form.addOption('issuer_name', '', 'Select');
+                    g_form.addOption('issuer_name', '', 'Select');
+                    g_form.clearOptions('avx_template');
+                    g_form.clearValue('avx_template');
                     g_form.setDisplay('avx_template', true);
                     g_form.setMandatory('avx_template', true);
-                    // g_form.addOption('avx_template', '', 'Select');
+                    g_form.addOption('avx_template', '', 'Select');
                     var pki_casettings = result.caSettings;
                     for (var pki = 0; pki < pki_casettings.length; pki++) {
                         if (pki_casettings[pki].name === ca_account) {
@@ -880,9 +873,9 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
                             ca_flag = 1;
                             if (CA === "GlobalSignAtlas") {
                                 var atlas_org = ca_settings[ca].vendorSpecificDetails.validationPolicy.subject_dn.organization.format;
-								g_form.setReadOnly('organization', true);
+                                g_form.setReadOnly('organization', true);
                                 g_form.setDisplay('organization', true);
-                                
+
                             }
                         }
                     }
@@ -926,9 +919,9 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
                     if (!result.certPolicyCsrParameter) {
                         throw "CSR parameters are not configured in appviewx Policy.";
                     }
-                    
+
                     if (CA === "GlobalSignAtlas") {
-						g_form.setValue('organization', atlas_org, atlas_org);
+                        g_form.setValue('organization', atlas_org, atlas_org);
                     } else {
                         var organization = htmlUnescape(result.certPolicyCsrParameter.organization);
                         g_form.setValue('organization', organization, organization);
@@ -1036,7 +1029,7 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>74e184f51b65d550cda7db91dd4bcb3e</sys_id>
-        <sys_mod_count>253</sys_mod_count>
+        <sys_mod_count>255</sys_mod_count>
         <sys_name>set_hash_types</sys_name>
         <sys_overrides/>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
@@ -1045,7 +1038,7 @@ function onChange(control, oldValue, newValue, isLoading, isTemplate) {
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>catalog_script_client_74e184f51b65d550cda7db91dd4bcb3e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-01 22:03:07</sys_updated_on>
+        <sys_updated_on>2026-12-17 13:33:25</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>

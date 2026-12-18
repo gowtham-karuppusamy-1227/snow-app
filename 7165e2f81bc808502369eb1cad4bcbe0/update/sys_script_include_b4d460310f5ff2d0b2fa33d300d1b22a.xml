@@ -37,6 +37,22 @@ trigger_renew_workflow.prototype = {
 
             var groupDetails = helper.getAssignmentGroupDetails(ritmGR);
             var assignment_group_name = groupDetails.assignment_group_name;
+            var change_ticket_type = gr_clm.change_ticket_type;
+            var standard_template;
+            var push_user_group;
+            if ((gr_clm.enable_change_ticket_creation || '').toString() == 'true') {
+                if ((gr_clm.assignment_group_selection || '').toString() == 'Use assignment group from clm settings') {
+                    push_user_group = gr_clm.push_user_group;
+                } else {
+                    push_user_group = (form.push_assignment_group || '').toString();
+                }
+                if (change_ticket_type == 'Normal') {
+                    var type;
+                } else if (change_ticket_type == 'Standard') {
+                    standard_template = gr_clm.standard_template;
+                }
+            }
+
             var cert_attr = helper.getCertificateAttributes(form, ritmGR, ca_tag_name, context.company, assignment_group_name);
             var approval = helper.getApprovalSettings(gr_clm, "renew");
 
@@ -51,6 +67,8 @@ trigger_renew_workflow.prototype = {
                 "csr_type": (form.csr_type || '').toString(),
                 "dns": (form.dns || '').toString(),
                 "ip_address": (form.ip_address || '').toString(),
+                "retain_old_sans": (form.retain_old_sans || '').toString(),
+                "san_names": (form.subject_alternative_name || '').toString(),
                 "email_id": (form.email_id || '').toString(),
                 "requestor_id": (ritmGR.requested_for.email || '').toString(),
                 "ritm_number": (ritmGR.number || '').toString(),
@@ -72,7 +90,12 @@ trigger_renew_workflow.prototype = {
                 "requestor_assignment_group": (assignment_group_name || '').toString(),
                 "form_assignment_group": (form.ticket_assignment_group.name || '').toString(),
                 "zip_certificate_file": (gr_clm.zip_the_certificate_file || false).toString(),
-                "zip_trust_certificate": (gr_clm.attach_trust_cert || false).toString()
+                "zip_trust_certificate": (gr_clm.attach_trust_cert || false).toString(),
+				"change_ticket_type": (change_ticket_type || "").toString(),
+                "push_user_group": (push_user_group || "").toString(),
+                "standard_template": (standard_template || "").toString(),
+                "enable_change_ticket_creation": (gr_clm.enable_change_ticket_creation || '').toString(),
+                "requestor_sys_id": (ritmGR.requested_for || '').toString(),
             };
 
             var payload = helper.createPayload(gr_clm.workflow_name_for_renew_appviewx, fieldInfo);
@@ -90,14 +113,13 @@ trigger_renew_workflow.prototype = {
     },
 
     type: 'trigger_renew_workflow'
-};
-]]></script>
+};]]></script>
         <sys_class_name>sys_script_include</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-02-26 20:18:08</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>b4d460310f5ff2d0b2fa33d300d1b22a</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_name>trigger_renew_workflow</sys_name>
         <sys_package display_value="AppViewX" source="x_avx_appviewx_aut">7165e2f81bc808502369eb1cad4bcbe0</sys_package>
         <sys_policy>read</sys_policy>
@@ -105,7 +127,7 @@ trigger_renew_workflow.prototype = {
         <sys_scope display_value="AppViewX">7165e2f81bc808502369eb1cad4bcbe0</sys_scope>
         <sys_update_name>sys_script_include_b4d460310f5ff2d0b2fa33d300d1b22a</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-28 16:45:58</sys_updated_on>
+        <sys_updated_on>2026-12-18 05:40:23</sys_updated_on>
     </sys_script_include>
     <sys_es_latest_script action="INSERT_OR_UPDATE">
         <id>b4d460310f5ff2d0b2fa33d300d1b22a</id>

@@ -4,11 +4,11 @@
             <is_plain_text>false</is_plain_text>
             <name/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:36</sys_created_on>
-            <sys_id>e67c32802fd0df50bbc4680cbfa4e346</sys_id>
+            <sys_created_on>2026-11-23 07:58:01</sys_created_on>
+            <sys_id>0572e0a02fbc1710bbc4680cbfa4e346</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:36</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:01</sys_updated_on>
             <text>Issuance Settings</text>
             <type display_value="Section Separator">443e806c0fd30000b12e6903cfe01281</type>
         </sys_ui_annotation>
@@ -16,25 +16,25 @@
             <is_plain_text>false</is_plain_text>
             <name/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:36</sys_created_on>
-            <sys_id>667c32802fd0df50bbc4680cbfa4e347</sys_id>
+            <sys_created_on>2026-11-23 07:58:01</sys_created_on>
+            <sys_id>0972e0a02fbc1710bbc4680cbfa4e347</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:36</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:01</sys_updated_on>
             <text>Push To End Device</text>
             <type display_value="Section Separator">443e806c0fd30000b12e6903cfe01281</type>
         </sys_ui_annotation>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>e67c32802fd0df50bbc4680cbfa4e346</element>
+            <element>0572e0a02fbc1710bbc4680cbfa4e346</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>ae7c32802fd0df50bbc4680cbfa4e35e</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>4172e0a02fbc1710bbc4680cbfa4e35f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type>annotation</type>
         </sys_ui_element>
@@ -42,13 +42,13 @@
             <element>send_certificate_to_end_user</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>6a7c32802fd0df50bbc4680cbfa4e35f</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>0d72e0a02fbc1710bbc4680cbfa4e35f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -56,13 +56,13 @@
             <element>certificate_retrieval_mode</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>267c32802fd0df50bbc4680cbfa4e360</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>c572e0a02fbc1710bbc4680cbfa4e360</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -70,13 +70,13 @@
             <element>certificate_retrieval_file_format</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>ee7c32802fd0df50bbc4680cbfa4e360</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>8172e0a02fbc1710bbc4680cbfa4e361</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -84,13 +84,13 @@
             <element>zip_the_certificate_file</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>aa7c32802fd0df50bbc4680cbfa4e361</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>4d72e0a02fbc1710bbc4680cbfa4e361</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -98,27 +98,27 @@
             <element>attach_trust_cert</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>667c32802fd0df50bbc4680cbfa4e362</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>0972e0a02fbc1710bbc4680cbfa4e362</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>667c32802fd0df50bbc4680cbfa4e347</element>
+            <element>0972e0a02fbc1710bbc4680cbfa4e347</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>227c32802fd0df50bbc4680cbfa4e363</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>8972e0a02fbc1710bbc4680cbfa4e36f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type>annotation</type>
         </sys_ui_element>
@@ -126,13 +126,13 @@
             <element>push_to_end_device</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>ea7c32802fd0df50bbc4680cbfa4e363</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>4572e0a02fbc1710bbc4680cbfa4e370</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -140,13 +140,13 @@
             <element>vendor_name</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>a67c32802fd0df50bbc4680cbfa4e364</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>0172e0a02fbc1710bbc4680cbfa4e371</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -154,13 +154,13 @@
             <element>time_zone</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>627c32802fd0df50bbc4680cbfa4e365</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>c972e0a02fbc1710bbc4680cbfa4e371</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -168,13 +168,13 @@
             <element>enable_change_ticket_creation</element>
             <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>2e7c32802fd0df50bbc4680cbfa4e365</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>8572e0a02fbc1710bbc4680cbfa4e372</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -182,13 +182,13 @@
             <element>change_ticket_type</element>
             <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>e67c32802fd0df50bbc4680cbfa4e366</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>4172e0a02fbc1710bbc4680cbfa4e373</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -196,13 +196,13 @@
             <element>standard_template</element>
             <position>12</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>a27c32802fd0df50bbc4680cbfa4e367</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>0d72e0a02fbc1710bbc4680cbfa4e373</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -210,13 +210,13 @@
             <element>assignment_group_selection</element>
             <position>13</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>6e7c32802fd0df50bbc4680cbfa4e367</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>c572e0a02fbc1710bbc4680cbfa4e374</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -224,13 +224,13 @@
             <element>push_user_group</element>
             <position>14</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>2a7c32802fd0df50bbc4680cbfa4e368</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>8172e0a02fbc1710bbc4680cbfa4e375</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -238,13 +238,13 @@
             <element>json_data</element>
             <position>15</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>e27c32802fd0df50bbc4680cbfa4e369</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>4d72e0a02fbc1710bbc4680cbfa4e375</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -252,13 +252,13 @@
             <element>old</element>
             <position>16</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>ae7c32802fd0df50bbc4680cbfa4e369</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>0972e0a02fbc1710bbc4680cbfa4e376</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -266,13 +266,13 @@
             <element>new</element>
             <position>17</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>6a7c32802fd0df50bbc4680cbfa4e36a</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>c172e0a02fbc1710bbc4680cbfa4e377</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -280,13 +280,13 @@
             <element>send_update_email</element>
             <position>18</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-10-28 09:22:37</sys_created_on>
-            <sys_id>267c32802fd0df50bbc4680cbfa4e36b</sys_id>
+            <sys_created_on>2026-11-23 07:58:02</sys_created_on>
+            <sys_id>8d72e0a02fbc1710bbc4680cbfa4e377</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Certificate Issuance" display_value="Certificate Issuance" name="x_avx_appviewx_aut_clm_settings" sys_domain="global" view="Default view">ffbf4d501ba15150cda7db91dd4bcb08</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-10-28 09:22:37</sys_updated_on>
+            <sys_updated_on>2026-11-23 07:58:02</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
